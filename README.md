@@ -1,7 +1,7 @@
-#Hola GitHub
+# Hola GitHub
 Es mi primer repositorio
 
-#Descripción
+## Descripción
 
 Programa sencillo escrito en C que imprime un mensaje en pantalla.
 
